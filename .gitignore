@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+.venv/
+*.parquet
+*.zip
+!tests/fixtures/*.parquet
+.DS_Store
+
+# build artifacts
+*.egg-info/
+build/
+dist/

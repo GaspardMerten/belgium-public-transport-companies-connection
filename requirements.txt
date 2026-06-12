@@ -1,0 +1,7 @@
+polars>=1.40
+duckdb>=1.5
+pyarrow>=18
+streamlit>=1.45
+plotly>=6.0
+requests>=2.32
+pytest>=8.0
